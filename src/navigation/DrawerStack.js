@@ -1,0 +1,17 @@
+import React from 'react';
+import { createDrawerNavigator } from '@react-navigation/drawer';
+import Home from '../screens/Home';
+import Chats from '../screens/Chats';
+import SettingsDrawer from '../screens/SettingsDrawer';
+
+const Drawer = createDrawerNavigator();
+
+export default function DrawerStack() {
+  return (
+    <Drawer.Navigator screenOptions={{ headerShown: false }}>
+      <Drawer.Screen name="Home" component={Home} />
+      <Drawer.Screen name="Chats" component={Chats} />
+      <Drawer.Screen name="SettingsDrawer" component={SettingsDrawer} />
+    </Drawer.Navigator>
+  );
+}
